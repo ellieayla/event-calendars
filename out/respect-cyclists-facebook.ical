@@ -60,7 +60,7 @@ BEGIN:VEVENT
 SUMMARY:Ghost Bike Ride For Jean Louis
 DTSTART;TZID=America/Toronto:20251101T140000
 DTEND;TZID=America/Toronto:20251101T153000
-DTSTAMP:20261129T054243Z
+DTSTAMP:20261201T054707Z
 UID:2aeb2798-b16e-5847-8cef-2243fb7287ee
 DESCRIPTION:On Friday\,  17 October 2025\, Jean Louis\, a 66-year-old male
  \, was cycling on Appleby Line and Harvester Road in Burlington. At approx
@@ -79,7 +79,7 @@ BEGIN:VEVENT
 SUMMARY:DAS 17
 DTSTART;TZID=America/Toronto:20260831T180000
 DTEND;TZID=America/Toronto:20260831T200000
-DTSTAMP:20261129T054243Z
+DTSTAMP:20261201T054707Z
 UID:5f06e69d-58ec-58ac-9d98-50db1b5a2b0f
 DESCRIPTION:Please join us for DAS17. \n\nIt's been now 17 years since Abo
  riginal cyclist and bike messenger Darcy Allan Sheppard was killed by the 
@@ -127,7 +127,7 @@ BEGIN:VEVENT
 SUMMARY:Cycling Good Cheer 2026
 DTSTART;TZID=America/Toronto:20261206T130000
 DTEND;TZID=America/Toronto:20261206T150000
-DTSTAMP:20261129T054243Z
+DTSTAMP:20261201T054707Z
 UID:6a644829-5ff0-5c08-8458-a485d7ff60c0
 DESCRIPTION:7th Annual CYCLING GOOD CHEER is  Sunday December 6th.\n\nMeet
   at 1PM at Raccoon Park  86 Soudan Ave (Yonge & Eglinton) to Harbourfront 
@@ -148,7 +148,7 @@ BEGIN:VEVENT
 SUMMARY:Ghost bike ride for cyclist killed on Wednesday November 25
 DTSTART;TZID=America/Toronto:20261203T180000
 DTEND;TZID=America/Toronto:20261203T200000
-DTSTAMP:20261129T054243Z
+DTSTAMP:20261201T054707Z
 UID:b1e41094-71b3-5c07-b2a4-a82928eda986
 DESCRIPTION:meet at 6:00\, ride at 6:30\nCreated by: Jo Koga\nURL: https:/
  /www.facebook.com/events/30318476944421281/
@@ -158,7 +158,7 @@ BEGIN:VEVENT
 SUMMARY:Ride of Silence 2026
 DTSTART;TZID=America/Toronto:20260520T184500
 DTEND;TZID=America/Toronto:20260520T204500
-DTSTAMP:20261129T054243Z
+DTSTAMP:20261201T054707Z
 UID:cc7c3c64-a683-5134-afbb-633312ce27b3
 DESCRIPTION:The Ride of Silence is a world wide event where people ride at
   7 PM local time on the 3rd Wednesday of May to remember fellow cyclists w
