@@ -8,7 +8,7 @@ BEGIN:VEVENT
 SUMMARY:Rec Hub DIY
 DTSTART:20261210T170000Z
 DTEND:20261210T180000Z
-DTSTAMP:20261201T054711Z
+DTSTAMP:20261203T054801Z
 UID:00c70ecf-80a9-5d2e-a3c8-5331c590cf75
 DESCRIPTION:The Cycle Toronto Rec Hub at 401 Richmond is a welcoming commu
  nity space that takes the intimidation out of bike maintenance and repair.
@@ -18,15 +18,14 @@ DESCRIPTION:The Cycle Toronto Rec Hub at 401 Richmond is a welcoming commu
  come to use our facilities.\n\nDIY service is first come\, first serve.\n
  \nFind out more: (https://www.cycleto.ca/rec_hub) cycleto.ca/rec_hub\nURL:
   https://www.cycleto.ca/rec_hub_diy_20261210
-LOCATION:Rec Hub at 401 Richmond\n550 Bayview Avenue\nToronto ON M4W 3X8\n
- CA
+LOCATION:Rec Hub at 401 Richmond\n401 Richmond\nToronto ON M5V 3A8\nCA
 URL:https://www.cycleto.ca/rec_hub_diy_20261210
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Rec Hub DIY
 DTSTART:20261203T170000Z
 DTEND:20261203T180000Z
-DTSTAMP:20261201T054711Z
+DTSTAMP:20261203T054802Z
 UID:2552009e-fc09-5b67-9640-3e4d7ba51dbe
 DESCRIPTION:The Cycle Toronto Rec Hub at 401 Richmond is a welcoming commu
  nity space that takes the intimidation out of bike maintenance and repair.
@@ -36,33 +35,14 @@ DESCRIPTION:The Cycle Toronto Rec Hub at 401 Richmond is a welcoming commu
  come to use our facilities.\n\nDIY service is first come\, first serve.\n
  \nFind out more: (https://www.cycleto.ca/rec_hub) cycleto.ca/rec_hub\nURL:
   https://www.cycleto.ca/rec_hub_diy_20261203
-LOCATION:Rec Hub at 401 Richmond\n550 Bayview Avenue\nToronto ON M4W 3X8\n
- CA
+LOCATION:Rec Hub at 401 Richmond\n401 Richmond\nToronto ON M5V 3A8\nCA
 URL:https://www.cycleto.ca/rec_hub_diy_20261203
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Rec Hub DIY
-DTSTART:20261201T170000Z
-DTEND:20261201T180000Z
-DTSTAMP:20261201T054711Z
-UID:350415f2-6de2-5d17-a082-890cb7f82f12
-DESCRIPTION:The Cycle Toronto Rec Hub at 401 Richmond is a welcoming commu
- nity space that takes the intimidation out of bike maintenance and repair.
- \n\nIF YOU'RE A TRAINED CYCLE TORONTO REC HUB VOLUNTEER\, SIGN UP FOR SUPP
- ORT SHIFTS.\n\nOur friendly staff and volunteers will help guide you throu
- gh the basics to keep you rolling. Even expert home mechanics are also wel
- come to use our facilities.\n\nDIY service is first come\, first serve.\n
- \nFind out more: (https://www.cycleto.ca/rec_hub) cycleto.ca/rec_hub\nURL:
-  https://www.cycleto.ca/rec_hub_diy_20261201
-LOCATION:Rec Hub at 401 Richmond\n550 Bayview Avenue\nToronto ON M4W 3X8\n
- CA
-URL:https://www.cycleto.ca/rec_hub_diy_20261201
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Rec Hub DIY
 DTSTART:20261217T170000Z
 DTEND:20261217T180000Z
-DTSTAMP:20261201T054711Z
+DTSTAMP:20261203T054803Z
 UID:43fa237a-a499-5b19-ac50-95dd6c412da8
 DESCRIPTION:The Cycle Toronto Rec Hub at 401 Richmond is a welcoming commu
  nity space that takes the intimidation out of bike maintenance and repair.
@@ -72,15 +52,30 @@ DESCRIPTION:The Cycle Toronto Rec Hub at 401 Richmond is a welcoming commu
  come to use our facilities.\n\nDIY service is first come\, first serve.\n
  \nFind out more: (https://www.cycleto.ca/rec_hub) cycleto.ca/rec_hub\nURL:
   https://www.cycleto.ca/rec_hub_diy_20261217
-LOCATION:Rec Hub at 401 Richmond\n550 Bayview Avenue\nToronto ON M4W 3X8\n
- CA
+LOCATION:Rec Hub at 401 Richmond\n401 Richmond w\nToronto ON M5V 3A8\nCA
 URL:https://www.cycleto.ca/rec_hub_diy_20261217
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Advanced Bike Mechanics
+DTSTART:20270225T230000Z
+DTEND:20270226T010000Z
+DTSTAMP:20261203T054802Z
+UID:9b152d1a-f0bf-55ed-b4ca-3d7432c53b30
+DESCRIPTION:Join our Advanced Maintenance Workshop at the Cycle Toronto Re
+ c Hub to learn hands-on skills including bike fit\, safety checks\, and dr
+ ive train care. This session provides access to all recommended tools and 
+ staff guidance to help you keep your bike safe and road-ready. You'll leav
+ e knowing how to perform advanced maintenance yourself and clearly underst
+ and fixing your bike.\n\nDoors: 6 PM\n\nSession: 6:00-8:00 PM\nURL: https:
+ //www.cycleto.ca/bike_repair_101_20270225
+LOCATION:401 Richmond\n401 Richmond W\n10\nToronto ON M5V 3A8\nCA
+URL:https://www.cycleto.ca/bike_repair_101_20270225
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The MGT Million Celebration and Bike Ride
 DTSTART:20261205T190000Z
 DTEND:20261205T213000Z
-DTSTAMP:20261201T054710Z
+DTSTAMP:20261203T054800Z
 UID:b4a73890-444d-528a-933b-6ba2f1523ef5
 DESCRIPTION:Bundle up\, grab your bike helmet or walking shoes\, and join 
  us at the water’s edge in anticipation of the millionth rider to roll on
@@ -138,28 +133,64 @@ LOCATION:Simcoe WaveDeck\n243 X Queens Quay West\nToronto ON M5J 2G8\nCA
 URL:https://www.cycleto.ca/the_mgt_million_celebration_and_bike_ride
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Rec Hub DIY
+SUMMARY:*CANCELED* Rec Hub DIY
 DTSTART:20261208T170000Z
 DTEND:20261208T180000Z
-DTSTAMP:20261201T054711Z
+DTSTAMP:20261203T054801Z
 UID:c48616df-3a47-5c54-b04a-b63a97624597
-DESCRIPTION:The Cycle Toronto Rec Hub at 401 Richmond is a welcoming commu
- nity space that takes the intimidation out of bike maintenance and repair.
- \n\nIF YOU'RE A TRAINED CYCLE TORONTO REC HUB VOLUNTEER\, SIGN UP FOR SUPP
- ORT SHIFTS.\n\nOur friendly staff and volunteers will help guide you throu
- gh the basics to keep you rolling. Even expert home mechanics are also wel
- come to use our facilities.\n\nDIY service is first come\, first serve.\n
- \nFind out more: (https://www.cycleto.ca/rec_hub) cycleto.ca/rec_hub\nURL:
-  https://www.cycleto.ca/rec_hub_diy_20261208
+DESCRIPTION:CANCELLED\n\nThe Cycle Toronto Rec Hub at 401 Richmond is a we
+ lcoming community space that takes the intimidation out of bike maintenanc
+ e and repair.\n\nIF YOU'RE A TRAINED CYCLE TORONTO REC HUB VOLUNTEER\, SIG
+ N UP FOR SUPPORT SHIFTS.\n\nOur friendly staff and volunteers will help gu
+ ide you through the basics to keep you rolling. Even expert home mechanics
+  are also welcome to use our facilities.\n\nDIY service is first come\, fi
+ rst serve.\n\nFind out more: (https://www.cycleto.ca/rec_hub) cycleto.ca/r
+ ec_hub\nURL: https://www.cycleto.ca/rec_hub_diy_20261208
 LOCATION:Rec Hub at 401 Richmond\n550 Bayview Avenue\nToronto ON M4W 3X8\n
  CA
 URL:https://www.cycleto.ca/rec_hub_diy_20261208
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Bike Repair 101
+DTSTART:20261215T230000Z
+DTEND:20261216T010000Z
+DTSTAMP:20261203T054802Z
+UID:d9113c3f-828c-5e38-b3d5-360e2ad7f413
+DESCRIPTION:Join our Basic Bike Maintenance Workshop at the Cycle Toronto 
+ Rec Hub to learn hands-on skills including bike fit\, safety checks\, and 
+ drive train care. This session provides access to all recommended tools an
+ d staff guidance to help you keep your bike safe and road-ready. You'll le
+ ave knowing how to perform routine maintenance yourself and clearly unders
+ tand the basics of fixing your bike.\n\nDoors: 6 PM\n\nSession: 6:00-8:00 
+ PM\nURL: https://www.cycleto.ca/bike_repair_101_20261215
+LOCATION:401 Richmond\n401 Richmond W\nBasement\nToronto ON M5V 3A8\nCA
+URL:https://www.cycleto.ca/bike_repair_101_20261215
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Urban Survival Cycling
+DTSTART:20270128T170000Z
+DTEND:20270128T180000Z
+DTSTAMP:20261203T054802Z
+UID:e3d83adb-c9c5-54c2-9b55-64610adc469a
+DESCRIPTION:Photo credit: Ralph Basco\n\nThe Cycle Toronto Rec Hub at 401 
+ Richmond is a welcoming community space that takes the intimidation out of
+  bike maintenance and repair.\n\nUrban Survival Cycling covers the essenti
+ als of riding and working by bike in Toronto. From choosing the right bike
+  and gear\, to skills like routing\, riding in traffic\, and handling extr
+ eme weather. It also explores survival skills such as communication\, buil
+ ding entry\, personal safety\, and dealing with authority. Whether you wan
+ t to work on the road\, commute year-round\, or just ride for fun\, this s
+ ession offers practical knowledge for surviving on two wheels in the city.
+ \n\nFind out more: (https://www.cycleto.ca/rec_hub) cycleto.ca/rec_hub\nUR
+ L: https://www.cycleto.ca/survival_urban_20270128
+LOCATION:Rec Hub at 401 Richmond\n401 Richmond W\nToronto ON M5V 3A8\nCA
+URL:https://www.cycleto.ca/survival_urban_20270128
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Rec Hub DIY
 DTSTART:20261215T170000Z
 DTEND:20261215T180000Z
-DTSTAMP:20261201T054711Z
+DTSTAMP:20261203T054802Z
 UID:f16c1d79-859b-51a0-a28f-cedb942477ce
 DESCRIPTION:The Cycle Toronto Rec Hub at 401 Richmond is a welcoming commu
  nity space that takes the intimidation out of bike maintenance and repair.
@@ -169,8 +200,7 @@ DESCRIPTION:The Cycle Toronto Rec Hub at 401 Richmond is a welcoming commu
  come to use our facilities.\n\nDIY service is first come\, first serve.\n
  \nFind out more: (https://www.cycleto.ca/rec_hub) cycleto.ca/rec_hub\nURL:
   https://www.cycleto.ca/rec_hub_diy_20261215
-LOCATION:Rec Hub at 401 Richmond\n550 Bayview Avenue\nToronto ON M4W 3X8\n
- CA
+LOCATION:Rec Hub at 401 Richmond\n401 Richmond w\nToronto ON M5V 3A8\nCA
 URL:https://www.cycleto.ca/rec_hub_diy_20261215
 END:VEVENT
 END:VCALENDAR
