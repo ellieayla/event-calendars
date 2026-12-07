@@ -75,35 +75,6 @@ URL:https://www.communitybikewaysto.ca/events/941rplmth088f1i3axr6plqksf0h
  is
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Koffee On The Kingsway (Biweekly) 
-DTSTART:20250711T113000Z
-DTEND:20250711T131500Z
-DTSTAMP:20250710T184905Z
-UID:2fab6d91-463c-5c69-a738-daeabd030582
-DESCRIPTION:Koffee on the Kingsway is an informal get-together at a coffee
-  shop or diner in The Kingsway area of Bloor West. Email us for specific d
- etails about the date (every second Friday) and location of the event\, wh
- ich usually runs between 7:30 and 9:15am. We rotate between local coffee s
- hops\, including Hot Oven Bakery\, Rouge Café\, Toast on Bloor\, Creme de
-  la Creme\, Coffee Tree Roastery (Bloor W Village)\, and Café de Flore.\n
- \n(mailto:Community.Bikeways.Toronto@gmail.com) Community.Bikeways.Toronto
- @gmail.com\n\n#block-1d52380b9bc3cbd6ef63 { --stroke-style: none\;--stroke
- -thickness: 6px\; } #block-1d52380b9bc3cbd6ef63 .sqs-html-content { --twea
- k-text-block-padding: 6% 6% 6% 6%\; --tweak-text-block-padding: initial\; 
- } #block-1d52380b9bc3cbd6ef63 { mix-blend-mode: var(--tweak-text-block-ble
- nd )\; border-radius: var(--tweak-text-block-radius)\; } #block-1d52380b9b
- c3cbd6ef63 { --tweak-text-block-radius: 0px 0px 0px 0px\; } #block-1d52380
- b9bc3cbd6ef63 { } @media screen and (max-width: 767px) { #block-1d52380b9b
- c3cbd6ef63 { } } @media screen and (max-width: 767px) { #block-1d52380b9bc
- 3cbd6ef63 .sqs-html-content { } } @media screen and (max-width: 767px) { }
- \nURL: https://www.communitybikewaysto.ca/events/tgpmbdarwxw3n968dy9msxl17
- 8l5rj-hes9w-d6lmx-bgrkn
-LOCATION:Café de Flore\, 2989 Bloor Street West\, Toronto\, ON\, M8X 1C1
- \, Canada
-URL:https://www.communitybikewaysto.ca/events/tgpmbdarwxw3n968dy9msxl178l5
- rj-hes9w-d6lmx-bgrkn
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:7th Annual Cycling Good Cheer
 DTSTART:20261206T180000Z
 DTEND:20261206T193000Z
