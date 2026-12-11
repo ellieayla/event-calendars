@@ -60,7 +60,7 @@ BEGIN:VEVENT
 SUMMARY:The 15th Annual New Years Day Ride
 DTSTART;TZID=America/Toronto:20270101T110000
 DTEND;TZID=America/Toronto:20270101T130000
-DTSTAMP:20261209T054506Z
+DTSTAMP:20261211T054431Z
 UID:565f65f3-a37b-54c3-b916-d326c439951d
 DESCRIPTION:The New Year’s Day Ride!\n\nStart the year off right on a bi
  ke ride with old friends and new friends! \n\nAny and all bikes and people
@@ -82,7 +82,7 @@ BEGIN:VEVENT
 SUMMARY:DAS 17
 DTSTART;TZID=America/Toronto:20260831T180000
 DTEND;TZID=America/Toronto:20260831T200000
-DTSTAMP:20261209T054506Z
+DTSTAMP:20261211T054431Z
 UID:5f06e69d-58ec-58ac-9d98-50db1b5a2b0f
 DESCRIPTION:Please join us for DAS17. \n\nIt's been now 17 years since Abo
  riginal cyclist and bike messenger Darcy Allan Sheppard was killed by the 
@@ -130,7 +130,7 @@ BEGIN:VEVENT
 SUMMARY:Cycling Good Cheer 2026
 DTSTART;TZID=America/Toronto:20261206T130000
 DTEND;TZID=America/Toronto:20261206T150000
-DTSTAMP:20261209T054506Z
+DTSTAMP:20261211T054431Z
 UID:6a644829-5ff0-5c08-8458-a485d7ff60c0
 DESCRIPTION:7th Annual CYCLING GOOD CHEER is  Sunday December 6th.\n\nMeet
   at 1PM at Raccoon Park  86 Soudan Ave (Yonge & Eglinton) to Harbourfront 
@@ -152,7 +152,7 @@ BEGIN:VEVENT
 SUMMARY:Ghost bike ride for cyclist killed on Wednesday November 25
 DTSTART;TZID=America/Toronto:20261203T180000
 DTEND;TZID=America/Toronto:20261203T200000
-DTSTAMP:20261209T054506Z
+DTSTAMP:20261211T054431Z
 UID:b1e41094-71b3-5c07-b2a4-a82928eda986
 DESCRIPTION:meet at 6:00\, ride at 6:30\nCreated by: Jo Koga\nEvent is in 
  the past.\nURL: https://www.facebook.com/events/30318476944421281/

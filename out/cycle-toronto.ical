@@ -6,26 +6,9 @@ NAME:Cycle TO
 X-WR-CALNAME:Cycle TO
 BEGIN:VEVENT
 SUMMARY:Rec Hub DIY
-DTSTART:20261210T170000Z
-DTEND:20261210T180000Z
-DTSTAMP:20261209T054510Z
-UID:00c70ecf-80a9-5d2e-a3c8-5331c590cf75
-DESCRIPTION:The Cycle Toronto Rec Hub at 401 Richmond is a welcoming commu
- nity space that takes the intimidation out of bike maintenance and repair.
- \n\nIF YOU'RE A TRAINED CYCLE TORONTO REC HUB VOLUNTEER\, SIGN UP FOR SUPP
- ORT SHIFTS.\n\nOur friendly staff and volunteers will help guide you throu
- gh the basics to keep you rolling. Even expert home mechanics are also wel
- come to use our facilities.\n\nDIY service is first come\, first serve.\n
- \nFind out more: (https://www.cycleto.ca/rec_hub) cycleto.ca/rec_hub\nURL:
-  https://www.cycleto.ca/rec_hub_diy_20261210
-LOCATION:Rec Hub at 401 Richmond\n401 Richmond\nToronto ON M5V 3A8\nCA
-URL:https://www.cycleto.ca/rec_hub_diy_20261210
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Rec Hub DIY
 DTSTART:20261217T170000Z
 DTEND:20261217T180000Z
-DTSTAMP:20261209T054509Z
+DTSTAMP:20261211T054435Z
 UID:43fa237a-a499-5b19-ac50-95dd6c412da8
 DESCRIPTION:The Cycle Toronto Rec Hub at 401 Richmond is a welcoming commu
  nity space that takes the intimidation out of bike maintenance and repair.
@@ -42,7 +25,7 @@ BEGIN:VEVENT
 SUMMARY:Advanced Bike Mechanics
 DTSTART:20270225T230000Z
 DTEND:20270226T010000Z
-DTSTAMP:20261209T054510Z
+DTSTAMP:20261211T054435Z
 UID:9b152d1a-f0bf-55ed-b4ca-3d7432c53b30
 DESCRIPTION:Join our Advanced Maintenance Workshop at the Cycle Toronto Re
  c Hub to learn hands-on skills including bike fit\, safety checks\, and dr
@@ -58,7 +41,7 @@ BEGIN:VEVENT
 SUMMARY:Introduction to Bike Mechanics
 DTSTART:20261215T230000Z
 DTEND:20261216T010000Z
-DTSTAMP:20261209T054509Z
+DTSTAMP:20261211T054435Z
 UID:d9113c3f-828c-5e38-b3d5-360e2ad7f413
 DESCRIPTION:Join our Basic Bike Maintenance Workshop at the Cycle Toronto 
  Rec Hub to learn hands-on skills including bike fit\, safety checks\, and 
@@ -74,7 +57,7 @@ BEGIN:VEVENT
 SUMMARY:Urban Survival Cycling
 DTSTART:20270128T170000Z
 DTEND:20270128T180000Z
-DTSTAMP:20261209T054509Z
+DTSTAMP:20261211T054435Z
 UID:e3d83adb-c9c5-54c2-9b55-64610adc469a
 DESCRIPTION:Photo credit: Ralph Basco\n\nThe Cycle Toronto Rec Hub at 401 
  Richmond is a welcoming community space that takes the intimidation out of
@@ -94,7 +77,7 @@ BEGIN:VEVENT
 SUMMARY:Rec Hub DIY
 DTSTART:20261215T170000Z
 DTEND:20261215T180000Z
-DTSTAMP:20261209T054509Z
+DTSTAMP:20261211T054435Z
 UID:f16c1d79-859b-51a0-a28f-cedb942477ce
 DESCRIPTION:The Cycle Toronto Rec Hub at 401 Richmond is a welcoming commu
  nity space that takes the intimidation out of bike maintenance and repair.
