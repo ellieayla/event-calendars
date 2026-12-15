@@ -8,7 +8,7 @@ BEGIN:VEVENT
 SUMMARY:Rec Hub DIY
 DTSTART:20261217T170000Z
 DTEND:20261217T180000Z
-DTSTAMP:20261213T054227Z
+DTSTAMP:20261215T054510Z
 UID:43fa237a-a499-5b19-ac50-95dd6c412da8
 DESCRIPTION:The Cycle Toronto Rec Hub at 401 Richmond is a welcoming commu
  nity space that takes the intimidation out of bike maintenance and repair.
@@ -25,7 +25,7 @@ BEGIN:VEVENT
 SUMMARY:Advanced Bike Mechanics
 DTSTART:20270225T230000Z
 DTEND:20270226T010000Z
-DTSTAMP:20261213T054228Z
+DTSTAMP:20261215T054511Z
 UID:9b152d1a-f0bf-55ed-b4ca-3d7432c53b30
 DESCRIPTION:Join our Advanced Maintenance Workshop at the Cycle Toronto Re
  c Hub to learn hands-on skills including bike fit\, safety checks\, and dr
@@ -41,7 +41,7 @@ BEGIN:VEVENT
 SUMMARY:Introduction to Bike Mechanics
 DTSTART:20261215T230000Z
 DTEND:20261216T010000Z
-DTSTAMP:20261213T054228Z
+DTSTAMP:20261215T054509Z
 UID:d9113c3f-828c-5e38-b3d5-360e2ad7f413
 DESCRIPTION:Join our Basic Bike Maintenance Workshop at the Cycle Toronto 
  Rec Hub to learn hands-on skills including bike fit\, safety checks\, and 
@@ -57,7 +57,7 @@ BEGIN:VEVENT
 SUMMARY:Urban Survival Cycling
 DTSTART:20270128T170000Z
 DTEND:20270128T180000Z
-DTSTAMP:20261213T054228Z
+DTSTAMP:20261215T054509Z
 UID:e3d83adb-c9c5-54c2-9b55-64610adc469a
 DESCRIPTION:Photo credit: Ralph Basco\n\nThe Cycle Toronto Rec Hub at 401 
  Richmond is a welcoming community space that takes the intimidation out of
@@ -77,7 +77,7 @@ BEGIN:VEVENT
 SUMMARY:Rec Hub DIY
 DTSTART:20261215T170000Z
 DTEND:20261215T180000Z
-DTSTAMP:20261213T054227Z
+DTSTAMP:20261215T054510Z
 UID:f16c1d79-859b-51a0-a28f-cedb942477ce
 DESCRIPTION:The Cycle Toronto Rec Hub at 401 Richmond is a welcoming commu
  nity space that takes the intimidation out of bike maintenance and repair.
