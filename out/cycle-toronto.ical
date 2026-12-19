@@ -5,27 +5,10 @@ METHOD:PUBLISH
 NAME:Cycle TO
 X-WR-CALNAME:Cycle TO
 BEGIN:VEVENT
-SUMMARY:Rec Hub DIY
-DTSTART:20261217T170000Z
-DTEND:20261217T180000Z
-DTSTAMP:20261217T054220Z
-UID:43fa237a-a499-5b19-ac50-95dd6c412da8
-DESCRIPTION:The Cycle Toronto Rec Hub at 401 Richmond is a welcoming commu
- nity space that takes the intimidation out of bike maintenance and repair.
- \n\nIF YOU'RE A TRAINED CYCLE TORONTO REC HUB VOLUNTEER\, SIGN UP FOR SUPP
- ORT SHIFTS.\n\nOur friendly staff and volunteers will help guide you throu
- gh the basics to keep you rolling. Even expert home mechanics are also wel
- come to use our facilities.\n\nDIY service is first come\, first serve.\n
- \nFind out more: (https://www.cycleto.ca/rec_hub) cycleto.ca/rec_hub\nURL:
-  https://www.cycleto.ca/rec_hub_diy_20261217
-LOCATION:Rec Hub at 401 Richmond\n401 Richmond w\nToronto ON M5V 3A8\nCA
-URL:https://www.cycleto.ca/rec_hub_diy_20261217
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Advanced Bike Mechanics
 DTSTART:20270225T230000Z
 DTEND:20270226T010000Z
-DTSTAMP:20261217T054223Z
+DTSTAMP:20261219T054232Z
 UID:9b152d1a-f0bf-55ed-b4ca-3d7432c53b30
 DESCRIPTION:Join our Advanced Maintenance Workshop at the Cycle Toronto Re
  c Hub to learn hands-on skills including bike fit\, safety checks\, and dr
@@ -38,10 +21,30 @@ LOCATION:401 Richmond\n401 Richmond W\n10\nToronto ON M5V 3A8\nCA
 URL:https://www.cycleto.ca/bike_repair_101_20270225
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Coldest Day of the Year Ride 2027
+DTSTART:20270213T150000Z
+DTEND:20270213T170000Z
+DTSTAMP:20261219T054231Z
+UID:9fd20e00-1c76-54c3-8a61-7429a2ad01a2
+DESCRIPTION:Coldest Day of the Year Ride 2027!\n\nThe Coldest Day of the Y
+ ear Ride is an annual ride organized by Cycle Toronto in partnership with 
+ the City of Toronto and Bike Share Toronto\, to celebrate Winter Commute M
+ onth!\n\nJoin us in this all-ages-and-abilities annual celebration of wint
+ er cycling. This 10 km ride starts and ends at Marilyn Bell Park where we'
+ ll cozy up with some hot chocolate and light snacks.\n\nDate: Saturday\, F
+ ebruary 13\, 2027\nTime: 10:00 am\nLocation: Marilyn Bell Park (1095 Lake 
+ Shore Blvd W)\nRide Distance: ~10km\n\nBike Share Toronto is offering a li
+ mited number of free bike share reservations. (https://forms.gle/bGHaAY12F
+ Z2BFxsx6) Click here to reserve a complimentary Bike Share bike for the ri
+ de.\nURL: https://www.cycleto.ca/cdoyr_2027
+LOCATION:Marilyn Bell Park\n1095 Lake Shore Blvd W\nToronto ON M6K 2R5\nCA
+URL:https://www.cycleto.ca/cdoyr_2027
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Urban Survival Cycling
 DTSTART:20270128T170000Z
 DTEND:20270128T180000Z
-DTSTAMP:20261217T054220Z
+DTSTAMP:20261219T054232Z
 UID:e3d83adb-c9c5-54c2-9b55-64610adc469a
 DESCRIPTION:Photo credit: Ralph Basco\n\nThe Cycle Toronto Rec Hub at 401 
  Richmond is a welcoming community space that takes the intimidation out of
