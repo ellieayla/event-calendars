@@ -8,7 +8,7 @@ BEGIN:VEVENT
 SUMMARY:Advanced Bike Mechanics
 DTSTART:20270225T230000Z
 DTEND:20270226T010000Z
-DTSTAMP:20261219T054232Z
+DTSTAMP:20261221T054233Z
 UID:9b152d1a-f0bf-55ed-b4ca-3d7432c53b30
 DESCRIPTION:Join our Advanced Maintenance Workshop at the Cycle Toronto Re
  c Hub to learn hands-on skills including bike fit\, safety checks\, and dr
@@ -24,7 +24,7 @@ BEGIN:VEVENT
 SUMMARY:Coldest Day of the Year Ride 2027
 DTSTART:20270213T150000Z
 DTEND:20270213T170000Z
-DTSTAMP:20261219T054231Z
+DTSTAMP:20261221T054234Z
 UID:9fd20e00-1c76-54c3-8a61-7429a2ad01a2
 DESCRIPTION:Coldest Day of the Year Ride 2027!\n\nThe Coldest Day of the Y
  ear Ride is an annual ride organized by Cycle Toronto in partnership with 
@@ -44,7 +44,7 @@ BEGIN:VEVENT
 SUMMARY:Urban Survival Cycling
 DTSTART:20270128T170000Z
 DTEND:20270128T180000Z
-DTSTAMP:20261219T054232Z
+DTSTAMP:20261221T054233Z
 UID:e3d83adb-c9c5-54c2-9b55-64610adc469a
 DESCRIPTION:Photo credit: Ralph Basco\n\nThe Cycle Toronto Rec Hub at 401 
  Richmond is a welcoming community space that takes the intimidation out of

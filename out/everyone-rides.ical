@@ -60,7 +60,7 @@ BEGIN:VEVENT
 SUMMARY:Open Streets on King
 DTSTART;TZID=America/Toronto:20260927T100000
 DTEND;TZID=America/Toronto:20260927T160000
-DTSTAMP:20261219T054230Z
+DTSTAMP:20261221T054232Z
 UID:39d47306-d5e6-5fb6-8fbd-3c32d5e07f72
 DESCRIPTION:We can't wait for the last Open Streets of 2026! We had a blas
  t at this same event this past June and are looking forward to running it 
@@ -81,7 +81,7 @@ BEGIN:VEVENT
 SUMMARY:MacMoves Waterfront Ride
 DTSTART;TZID=America/Toronto:20260923T120000
 DTEND;TZID=America/Toronto:20260923T133000
-DTSTAMP:20261219T054230Z
+DTSTAMP:20261221T054232Z
 UID:b7a05d63-7f46-5a40-b99d-8362eac18b75
 DESCRIPTION:Are you a McMaster student looking to explore Hamilton by bike
  ?! Come join us for a group ride departing from campus along the beautiful
@@ -97,7 +97,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Lights Ride 2026
 DTSTART;TZID=America/Toronto:20261216T180000
 DTEND;TZID=America/Toronto:20261216T193000
-DTSTAMP:20261219T054230Z
+DTSTAMP:20261221T054231Z
 UID:c03b8718-9195-5464-a748-0ed04000d126
 DESCRIPTION:It's gonna be chilly\, but we don't mind ☃️ Bundle up and 
  join us for our last ride of the year!\n\nLet's celebrate the end of 2026 
