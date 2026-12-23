@@ -239,6 +239,17 @@ LOCATION:Southeast corner of Mill and Parliament St.\, Toronto\, Ontario\,
 URL:https://www.communitybikewaysto.ca/events/ride-the-loop-1
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Ring in the New Year
+DTSTART:20270101T043000Z
+DTEND:20270101T053000Z
+DTSTAMP:20261223T010350Z
+UID:7196b85d-ee07-5e0e-a4c5-3d9e718c5a3e
+DESCRIPTION:\nURL: https://www.communitybikewaysto.ca/events/ring-in-the-n
+ ew-year
+LOCATION:Bloor St. Bike Counter\, Toronto\, Ontario\, M6P 3K6\, Canada
+URL:https://www.communitybikewaysto.ca/events/ring-in-the-new-year
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:EcoFair 2026
 DTSTART:20260426T150000Z
 DTEND:20260426T200000Z
@@ -613,5 +624,18 @@ LOCATION:S Walter Stewart Library\, 170 Memorial Park Avenue\, Toronto\, O
  ntario\, M4J 2K5\, Canada
 URL:https://www.communitybikewaysto.ca/events/e-bikes-whats-old-whats-new-
  whats-missing
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Loop and Link Summit 2027
+DTSTART:20270124T190000Z
+DTEND:20270124T210000Z
+DTSTAMP:20261223T010844Z
+UID:ffa89309-eec1-5d9e-9278-c198c1303625
+DESCRIPTION:\nURL: https://www.communitybikewaysto.ca/events/7lednivr631hy
+ 61e9pj5zrsszudmkh
+LOCATION:Albert Campbell Library\, 496 Birchmount Road\, Toronto\, Ontario
+ \, M1K 1N8\, Canada
+URL:https://www.communitybikewaysto.ca/events/7lednivr631hy61e9pj5zrsszudm
+ kh
 END:VEVENT
 END:VCALENDAR
